@@ -1,111 +1,22 @@
+<h1 align="center">Hi 👋, I'm Tanvir Ahsan Habib</h1>
+<h3 align="center">Web Development & Software Engineering | Frontend & Backend | Modern Applications | CMS & E-commerce | API Integration | UI/UX | Database Systems</h3>
 
-<!--
-  GitHub Profile README
-  Replace YOUR_USERNAME and contact placeholders before publishing.
--->
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=tanvirahsanhabib1&label=Profile%20views&color=0e75b6&style=flat" alt="tanvirahsanhabib1" /> </p>
 
-<div align="center">
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=tanvirahsanhabib1" alt="tanvirahsanhabib1" /></a> </p>
 
-# TANVIR AHSAN HABIB
+- 📫 How to reach me **tanvirahsanhabib2@gmail.com**
 
-### Full-Stack Web Developer
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://fb.com/tanvirahsanhabib1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="tanvirahsanhabib1" height="30" width="40" /></a>
+</p>
 
-Building modern web experiences through clean code, thoughtful design, and practical engineering.
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
 
-<br/>
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tanvirahsanhabib1&show_icons=true&locale=en&layout=compact" alt="tanvirahsanhabib1" /></p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tanvirahsanhabib1&show_icons=true&locale=en" alt="tanvirahsanhabib1" /></p>
 
-</div>
-
----
-
-## About
-
-I'm a web development enthusiast focused on building functional, scalable, and user-centric digital solutions.
-
-My interests span modern web technologies, frontend engineering, backend development, WordPress ecosystems, and software architecture.
-
-- Focused on building practical digital products.
-- Interested in clean code and maintainable architecture.
-- Exploring modern web development technologies.
-- Continuously improving engineering and problem-solving skills.
-
----
-
-## Technology & Tools
-
-**Currently Working With**
-
-![HTML5](https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css3&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-000000?style=flat-square&logo=wordpress&logoColor=white)
-
-**Development Environment**
-
-![Git](https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-000000?style=flat-square&logo=visualstudiocode&logoColor=white)
-
----
-
-## Areas of Interest
-
-- Full-Stack Web Development
-- Frontend Development
-- Backend Engineering
-- WordPress Development
-- REST API & Database Design
-- UI/UX Implementation
-- Web Performance & Optimization
-- Automation & Digital Solutions
-
----
-
-## Featured Projects
-
-> Selected projects will be showcased here as development progresses.
-
-| Project | Description | Technologies |
-|:--|:--|:--|
-| Project One | Web Application | To be added |
-| Project Two | Business Website | To be added |
-| Project Three | Management System | To be added |
-
----
-
-## GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&title_color=000000&text_color=555555&icon_color=000000&bg_color=ffffff" alt="GitHub Statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&title_color=000000&text_color=555555&bg_color=ffffff" alt="Most Used Languages" />
-
-</div>
-
----
-
-## Current Focus
-
-Expanding my expertise in full-stack development, improving software engineering practices, and building meaningful digital products.
-
----
-
-## Let's Connect
-
-Interested in technology, collaboration, and building useful products.
-
-**Email:** YOUR_EMAIL
-
-<div align="center">
-
----
-
-*Designing. Developing. Improving.*
-
-**© Tanvir Ahsan Habib**
-
-</div>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tanvirahsanhabib1&" alt="tanvirahsanhabib1" /></p>
