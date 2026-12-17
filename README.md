@@ -45,23 +45,55 @@ I am a **Digital Marketer and Web Designer** and the founder of **Creative Ghor*
 
 ## 💻 Skills & Tools
 
-**Marketing**
-![Meta Ads](https://img.shields.io/badge/Meta%20Ads-0467DF?style=flat-square&logo=meta&logoColor=white)
-![Facebook](https://img.shields.io/badge/Facebook%20Marketing-1877F2?style=flat-square&logo=facebook&logoColor=white)
-![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)
-![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)
+<div align="center">
 
-**Web Development**
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+**📣 Digital Marketing**
 
-**Design & Tools**
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=flat-square&logo=hostinger&logoColor=white)
+![Meta Ads](https://img.shields.io/badge/Meta_Ads-0B2A4A?style=flat-square&logo=meta&logoColor=white)
+![Facebook Marketing](https://img.shields.io/badge/Facebook_Marketing-0B2A4A?style=flat-square&logo=facebook&logoColor=white)
+![Instagram Marketing](https://img.shields.io/badge/Instagram_Marketing-0B2A4A?style=flat-square&logo=instagram&logoColor=white)
+![YouTube Marketing](https://img.shields.io/badge/YouTube_Marketing-0B2A4A?style=flat-square&logo=youtube&logoColor=white)
+![WhatsApp Business](https://img.shields.io/badge/WhatsApp_Business-0B2A4A?style=flat-square&logo=whatsapp&logoColor=white)
+
+**🔍 SEO**
+
+![On-Page SEO](https://img.shields.io/badge/On-Page_SEO-0E7C7B?style=flat-square)
+![Technical SEO](https://img.shields.io/badge/Technical_SEO-0E7C7B?style=flat-square)
+
+**🎨 Frontend Development**
+
+![HTML5](https://img.shields.io/badge/HTML5-0B2A4A?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-0B2A4A?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-0B2A4A?style=flat-square&logo=javascript&logoColor=white)
+![Responsive Design](https://img.shields.io/badge/Responsive_Design-0E7C7B?style=flat-square)
+
+**⚙️ Backend Development**
+
+![REST API Integration](https://img.shields.io/badge/REST_API_Integration-0E7C7B?style=flat-square)
+![User Authentication](https://img.shields.io/badge/User_Authentication-0E7C7B?style=flat-square)
+
+**🛒 CMS & E-commerce**
+
+![WordPress](https://img.shields.io/badge/WordPress-0B2A4A?style=flat-square&logo=wordpress&logoColor=white)
+![E-commerce Development](https://img.shields.io/badge/E-commerce_Development-0E7C7B?style=flat-square)
+
+**🗄️ Database**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B2A4A?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-0B2A4A?style=flat-square&logo=supabase&logoColor=white)
+
+**✏️ UI/UX & Graphic Design**
+
+![Canva](https://img.shields.io/badge/Canva-0B2A4A?style=flat-square&logo=canva&logoColor=white)
+![UI/UX Design](https://img.shields.io/badge/UI%2FUX_Design-0E7C7B?style=flat-square)
+
+**🧰 Development Tools**
+
+![GitHub](https://img.shields.io/badge/GitHub-0B2A4A?style=flat-square&logo=github&logoColor=white)
+![Hostinger](https://img.shields.io/badge/Hostinger-0B2A4A?style=flat-square&logo=hostinger&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-0B2A4A?style=flat-square&logo=googlesheets&logoColor=white)
+
+</div>
 
 ---
 
