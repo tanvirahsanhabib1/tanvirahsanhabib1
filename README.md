@@ -1,22 +1,104 @@
-<h1 align="center">Hi 👋, I'm Tanvir Ahsan Habib</h1>
-<h3 align="center">Web Development & Software Engineering | Frontend & Backend | Modern Applications | CMS & E-commerce | API Integration | UI/UX | Database Systems</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=tanvirahsanhabib1&label=Profile%20views&color=0e75b6&style=flat" alt="tanvirahsanhabib1" /> </p>
+<img src="assets/banner.svg" alt="Tanvir Ahsan Habib — Digital Marketer &amp; Web Designer" width="100%"/>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=tanvirahsanhabib1" alt="tanvirahsanhabib1" /></a> </p>
+# Hi, I'm Tanvir Ahsan Habib 👋
 
-- 📫 How to reach me **tanvirahsanhabib2@gmail.com**
+### Digital Marketer & Web Designer
+**Founder & CEO, Creative Ghor** — Digital Marketing Agency, Bangladesh 🇧🇩
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://fb.com/tanvirahsanhabib1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="tanvirahsanhabib1" height="30" width="40" /></a>
-</p>
+[![Website](https://img.shields.io/badge/Website-creativeghor.com-0B2A4A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://creativeghor.com)
+[![Facebook](https://img.shields.io/badge/Facebook-Creative%20Ghor-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/creativeghorr)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat%20Now-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801828815653)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanvirahsanhabib2@gmail.com)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://laravel.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-plain-wordmark.svg" alt="laravel" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> <a href="https://zapier.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/zapier/zapier-icon.svg" alt="zapier" width="40" height="40"/> </a> </p>
+![Profile Views](https://komarev.com/ghpvc/?username=tanvirahsanhabib1&label=Profile%20Views&color=0B2A4A&style=flat)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tanvirahsanhabib1&show_icons=true&locale=en&layout=compact" alt="tanvirahsanhabib1" /></p>
+</div>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tanvirahsanhabib1&show_icons=true&locale=en" alt="tanvirahsanhabib1" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tanvirahsanhabib1&" alt="tanvirahsanhabib1" /></p>
+## 👨‍💼 About Me
+
+I am a **Digital Marketer and Web Designer** and the founder of **Creative Ghor**, a digital marketing agency in Bangladesh. I help businesses, educational institutions and madrasas grow online through result-driven Facebook advertising, professional websites and complete social media marketing.
+
+- 🎯 **Meta Ads Specialist** — experienced in Engagement, Lead and Message campaigns
+- 🌐 **Web Designer** — agency, madrasa, e-commerce and portfolio websites
+- 🎓 **Admission Campaign Expert** — student admission campaigns for madrasas and educational institutions
+- 💳 **Meta Verified Ad Account Service** — solutions for disabled ad accounts and spending limit issues
+- 🤝 I treat every client's work as my own and deliver with full responsibility, InshaAllah
+
+---
+
+## 🛠️ Services
+
+| Service | Description |
+|---|---|
+| 📣 **Facebook Ads Management** | Engagement, Lead, Message and Instant Form campaigns |
+| 🌐 **Website Design & Development** | Agency, madrasa, e-commerce, portfolio and CRM websites |
+| 📱 **Social Media Marketing** | Facebook Page setup, content planning and growth |
+| 🎓 **Admission Campaigns** | Student admission promotion for madrasas and institutions |
+| 💳 **Meta Verified Ad Account** | Disabled ad account, unverified business and limit solutions |
+| 🛒 **E-commerce Setup** | Online shop websites with order management |
+
+---
+
+## 💻 Skills & Tools
+
+**Marketing**
+![Meta Ads](https://img.shields.io/badge/Meta%20Ads-0467DF?style=flat-square&logo=meta&logoColor=white)
+![Facebook](https://img.shields.io/badge/Facebook%20Marketing-1877F2?style=flat-square&logo=facebook&logoColor=white)
+![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)
+![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)
+
+**Web Development**
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+
+**Design & Tools**
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Hostinger](https://img.shields.io/badge/Hostinger-673DE6?style=flat-square&logo=hostinger&logoColor=white)
+
+---
+
+## 🚀 Featured Work
+
+| Project | Description |
+|---|---|
+| **Creative Ghor** | My digital marketing agency and its 33-page website — [creativeghor.com](https://creativeghor.com) |
+| **IIOM** | Website for International Islamic Online Madrasah — [iiombd.com](https://iiombd.com) |
+| **Tahfizul Quran International Madrasa** | 15-page madrasa website with WhatsApp admission forms |
+| **Creative Ghor CRM** | Client management system — leads, finance and invoices |
+| **Tanvir Shop** | E-commerce website for mobile accessories and gadgets |
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tanvirahsanhabib1&show_icons=true&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tanvirahsanhabib1&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+## 📞 Let's Work Together
+
+Need Facebook Ads or a professional website for your business, madrasa or educational institution? Let's talk.
+
+- 🌐 **Website:** [creativeghor.com](https://creativeghor.com)
+- 📘 **Facebook:** [facebook.com/creativeghorr](https://facebook.com/creativeghorr)
+- 💬 **WhatsApp:** [01828815653](https://wa.me/8801828815653)
+- ✉️ **Email:** tanvirahsanhabib2@gmail.com
+
+<div align="center">
+
+### Let's start your business's online journey today, InshaAllah. 🚀
+
+</div>
